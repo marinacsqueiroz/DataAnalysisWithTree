@@ -1,6 +1,6 @@
 # Previsão de sobrevivência em hepatite com Árvore de Decisão e Random Forest
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
 Projeto de classificação que prevê se um paciente com hepatite **sobrevive ou vai a óbito** a partir de 19 variáveis clínicas e laboratoriais, comparando **Árvore de Decisão** e **Random Forest** com scikit-learn.
 
@@ -50,12 +50,17 @@ jupyter notebook HepatiteForecasting.ipynb
 ├── HepatiteForecasting.ipynb   # análise completa
 ├── data/                       # base Hepatitis (treino e teste)
 ├── images/                     # gráficos gerados pelo notebook
-└── requirements.txt
+├── requirements.txt
+└── LICENSE
 ```
 
 ## Dados
 
 [Hepatitis — UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/46/hepatitis) (licença CC BY 4.0), na versão dividida em treino/teste de [zahangirbd/medical_data_for_classification](https://github.com/zahangirbd/medical_data_for_classification/tree/master/data/Hepatitis).
+
+## Licença
+
+Código sob a licença [MIT](LICENSE). Os dados seguem a licença da fonte original (CC BY 4.0).
 
 ## Referências
 
